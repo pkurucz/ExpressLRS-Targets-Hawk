@@ -1,0 +1,31 @@
+{
+  "customised": true,
+  "serial_rx": 13,
+  "serial_tx": 14,
+  "serial1_rx": 44,
+  "serial1_tx": 43,
+  "radio_busy": 42,
+  "radio_dio1": 41,
+  "radio_miso": 39,
+  "radio_mosi": 38,
+  "radio_nss": 36,
+  "radio_sck": 37,
+  "radio_rst": 35,
+  "radio_dcdc": false,
+
+  "power_min": 0,
+  "power_high": 0,
+  "power_max": 0,
+  "power_default": 0,
+  "power_control": 0,
+  "power_values": [13],
+  "power_lna_gain": 0,
+  
+  "led": 18,
+  "led_red_invert": true,
+  "button": 0,
+  "vbat": 6,
+  "vbat_offset": 12,
+  "vbat_scale": 310,
+  "pwm_outputs": [12,11,10,9]
+}
