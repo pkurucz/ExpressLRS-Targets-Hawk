@@ -4217,5 +4217,28 @@
                 "firmware": "Unified_ESP32C3_2400_RX"
             }
         }
+    },
+    "pkurucz": {
+        "name": "PKURUCZ",
+        "rx_2400": {
+            "rx-pkurucz-2400-s3": {
+                "product_name": "PKurucz 2.4 GHz S3FH4R2 PWM 6",
+                "lua_name": "PKURUCZ RX PWM 6",
+                "layout_file": "PKurucz S3 2400 PWM 6.json",
+                "upload_methods": ["uart", "wifi", "betaflight"],
+                "min_version": "3.5.0",
+                "platform": "esp32-s3",
+                "firmware": "Unified_ESP32S3FH4R2_2400_RX"
+            },
+            "rx-pkurucz-td-pa-2400-s3": {
+                "product_name": "PKurucz 2.4 GHz S3FH4R2 TD PA PWM 6",
+                "lua_name": "PKURUCZ RX TD PWM 6",
+                "layout_file": "PKurucz S3 2400 True Diversity PWM 6.json",
+                "upload_methods": ["uart", "wifi", "betaflight"],
+                "min_version": "3.5.0",
+                "platform": "esp32-s3",
+                "firmware": "Unified_ESP32S3FH4R2_2400_RX"
+            }
+        }
     }
 }
