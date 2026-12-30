@@ -3334,6 +3334,16 @@
                 "firmware": "Unified_ESP32_2400_TX",
                 "prior_target_name": "RadioMaster_Ranger_Micro_2400_TX"
             },
+            "ranger-micro-debug": {
+                "product_name": "RadioMaster Ranger Micro 2.4GHz TX Debug",
+                "lua_name": "RM Ranger Debug",
+                "layout_file": "Radiomaster Ranger Micro Debug.json",
+                "upload_methods": ["uart", "wifi"],
+                "min_version": "4.2.0",
+                "platform": "esp32",
+                "firmware": "Unified_ESP32_2400_TX",
+                "prior_target_name": "RadioMaster_Ranger_Micro_2400_TX"
+            },
             "ranger-nano": {
                 "product_name": "RadioMaster Ranger Nano 2.4GHz TX",
                 "lua_name": "RM Ranger Nano",
@@ -4221,6 +4231,24 @@
     "pkurucz": {
         "name": "PKURUCZ",
         "rx_2400": {
+            "rx-pkurucz-g-nicerf-lr2021-s3": {
+                "product_name": "PKurucz G-NiceRF LR2021 ESP32-S3 RX",
+                "lua_name": "PKURUCZ LR2021 RX",
+                "layout_file": "PKurucz G-NiceRF LR2021 ESP32S3.json",
+                "upload_methods": ["uart", "wifi", "betaflight"],
+                "min_version": "4.2.0",
+                "platform": "esp32-s3",
+                "firmware": "Unified_G_NiceRF_LR2021_ESP32S3_RX"
+            },
+            "rx-pkurucz-g-nicerf-lr2021-nopa-s3": {
+                "product_name": "PKurucz G-NiceRF LR2021 NOPA ESP32-S3 RX",
+                "lua_name": "PKURUCZ LR2021 NOPA RX",
+                "layout_file": "PKurucz G-NiceRF LR2021 NOPA ESP32S3.json",
+                "upload_methods": ["uart", "wifi", "betaflight"],
+                "min_version": "4.2.0",
+                "platform": "esp32-s3",
+                "firmware": "Unified_G_NiceRF_LR2021_ESP32S3_RX"
+            },
             "rx-pkurucz-2400-s3": {
                 "product_name": "PKurucz 2.4 GHz S3FH4R2 PWM 6",
                 "lua_name": "PKURUCZ RX PWM 6",
